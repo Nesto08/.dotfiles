@@ -3,10 +3,7 @@
 }
 
 .urlbarView-body-inner ~ #urlbar-one-offs,
-#urlbar .search-one-offs {
-  display: none !important;
-}
-
+#urlbar .search-one-offs,
 #urlbar .search-panel-one-offs-container,
 #urlbar-one-offs-container {
   display: none !important;
@@ -21,23 +18,14 @@
   opacity: 0 !important;
 }
 
-#urlbar[focused] #urlbar-input::placeholder,
-#urlbar:not([focused]) #urlbar-input::placeholder {
-  color: transparent !important;
-}
-
 #identity-box[pageproxystate="invalid"] #identity-icon,
 #urlbar-search-button,
 #urlbar .searchmode-switcher-icon {
   display: none !important;
 }
 
-#urlbar-go-button {
-  display: none !important;
-}
-
-#urlbar .urlbar-go-button,
-#urlbar-go-button {
+#urlbar-go-button,
+#urlbar .urlbar-go-button {
   display: none !important;
 }
 
@@ -45,43 +33,10 @@
   display: none !important;
 }
 
-#urlbar[focused] > #urlbar-background,
-#urlbar[focused="true"] > #urlbar-background {
-  outline: none !important;
-  border: none !important;
-  box-shadow: none !important;
-}
-
 .urlbarView {
   display: none !important;
 }
 
-#urlbar[breakout][breakout-extend] > #urlbar-background {
-  height: var(--urlbar-height) !important;
-}
-
-#urlbar-background,
-#urlbar[focused] > #urlbar-background,
-#urlbar[focused="true"] > #urlbar-background,
-#urlbar[breakout][breakout-extend] > #urlbar-background,
-#urlbar:focus-within > #urlbar-background {
-  outline: none !important;
-  outline-width: 0 !important;
-  border: none !important;
-  box-shadow: none !important;
-}
-
-#urlbar-input,
-#urlbar-input:focus {
-  outline: none !important;
-  box-shadow: none !important;
-}
-
-:root {
-  --focus-outline-color: transparent !important;
-  --toolbar-field-focus-border-color: transparent !important;
-}
-
 :root,
 #navigator-toolbox,
 #nav-bar,
@@ -95,24 +50,7 @@
   --arrowpanel-border-color: transparent !important;
 }
 
-/* Viền của bảng gợi ý / khung nở rộng khi gõ chữ */
-#urlbar[breakout][breakout-extend] > #urlbar-background,
-#urlbar[open] > #urlbar-background {
-  border: 0 !important;
-  out
-:root,
-#navigator-toolbox,
-#nav-bar,
-#urlbar {
-  --lwt-toolbar-field-border-color: transparent !important;
-  --lwt-toolbar-field-focus-border-color: transparent !important;
-  --toolbar-field-border-color: transparent !important;
-  --toolbar-field-focus-border-color: transparent !important;
-  --urlbar-border-color: transparent !important;
-  --focus-outline-color: transparent !important;
-  --arrowpanel-border-color: transparent !important;
-}
-#urlbar
+#urlbar,
 #urlbar *,
 #urlbar-background,
 #urlbar[focused] > #urlbar-background,
@@ -135,6 +73,7 @@
 
 #urlbar[breakout][breakout-extend] > #urlbar-background,
 #urlbar[open] > #urlbar-background {
+  height: var(--urlbar-height) !important;
   background-clip: padding-box !important;
 }
 
@@ -144,4 +83,28 @@
 }
 #star-button-box #star-button {
   opacity: 0 !important;
+}
+
+#vertical-tabs-container #tabbrowser-tabs,
+#vertical-tabs-container {
+  width: 100px !important;
+  min-width: 100px !important;
+  max-width: 100px !important;
+}
+
+#sidebar-box[sidebarcommand="viewTabsSidebar"] {
+  width: 100px !important;
+  min-width: 100px !important;
+  max-width: 100px !important;
+}
+
+#PersonalToolbar {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+#PlacesToolbarItems {
+  display: flex !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
 }
