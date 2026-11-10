@@ -2,23 +2,14 @@
   text-align: center !important;
 }
 
-#identity-box.chromeUI {
-  display: none !important;
-}
-
 #urlbar-input::placeholder {
   color: transparent !important;
   opacity: 0 !important;
 }
 
-#identity-box[pageproxystate="invalid"] #identity-icon {
-  display: none !important;
-}
-
-#statuspanel {
-  display: none !important;
-}
-
+#identity-box.chromeUI,
+#identity-box[pageproxystate="invalid"] #identity-icon,
+#statuspanel,
 .urlbarView {
   display: none !important;
 }
@@ -26,6 +17,8 @@
 :root,
 #navigator-toolbox,
 #nav-bar,
+#PersonalToolbar,
+#urlbar-container,
 #urlbar {
   --lwt-toolbar-field-border-color: transparent !important;
   --lwt-toolbar-field-focus-border-color: transparent !important;
@@ -34,38 +27,76 @@
   --urlbar-border-color: transparent !important;
   --focus-outline-color: transparent !important;
   --arrowpanel-border-color: transparent !important;
+
+  --toolbar-field-background-color: transparent !important;
+  --toolbar-field-focus-background-color: transparent !important;
+  --lwt-toolbar-field-background-color: transparent !important;
+  --lwt-toolbar-field-focus-background-color: transparent !important;
+  --urlbar-box-bgcolor: transparent !important;
+  --urlbar-box-hover-bgcolor: transparent !important;
+  --urlbar-box-active-bgcolor: transparent !important;
+  --urlbar-box-focus-bgcolor: transparent !important;
+  --urlbar-background-color: transparent !important;
+  --urlbar-input-bgcolor: transparent !important;
+  --urlbar-focus-bgcolor: transparent !important;
+  --urlbar-container-bgcolor: transparent !important;
+  --input-bgcolor: transparent !important;
 }
 
-#urlbar,
-#urlbar *,
-#urlbar-background,
-#urlbar[focused] > #urlbar-background,
-#urlbar[focused="true"] > #urlbar-background,
-#urlbar[open] > #urlbar-background,
-#urlbar[breakout][breakout-extend] > #urlbar-background,
-#urlbar:focus-within > #urlbar-background,
-#urlbar-input-container,
-#urlbar-input-container[focused],
-#urlbar-input,
-#urlbar-input:focus,
-.urlbarView {
+#nav-bar,
+#PersonalToolbar {
+  --toolbar-bgcolor: transparent !important;
+  --toolbar-bgimage: none !important;
+}
+
+#nav-bar,
+#PersonalToolbar {
+  background: transparent !important;
   border: 0 !important;
-  border-color: transparent !important;
-  outline: 0 !important;
-  outline-color: transparent !important;
-  outline-width: 0 !important;
   box-shadow: none !important;
 }
 
-#urlbar[breakout][breakout-extend] > #urlbar-background,
-#urlbar[open] > #urlbar-background {
-  height: var(--urlbar-height) !important;
-  background-clip: padding-box !important;
+#urlbar-background {
+  display: none !important;
+}
+
+#urlbar::before,
+#urlbar::after {
+  display: none !important;
+}
+
+#urlbar,
+#urlbar-container,
+#urlbar-container *:not(.searchmode-switcher):not(.searchmode-switcher *) {
+  background-color: transparent !important;
+}
+
+#urlbar,
+#urlbar * {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+#urlbar,
+#urlbar-input-container,
+#urlbar-input {
+  appearance: none !important;
+  backdrop-filter: none !important;
+  filter: none !important;
 }
 
 #PersonalToolbar {
   display: flex !important;
   justify-content: center !important;
+}
+
+#PersonalToolbar > *,
+#personal-bookmarks,
+#PlacesToolbar,
+#PlacesToolbarItems,
+#PlacesToolbarDropIndicatorHolder {
+  background: transparent !important;
 }
 
 #PlacesToolbarItems {
