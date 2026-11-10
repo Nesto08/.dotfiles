@@ -2,13 +2,6 @@
   text-align: center !important;
 }
 
-.urlbarView-body-inner ~ #urlbar-one-offs,
-#urlbar .search-one-offs,
-#urlbar .search-panel-one-offs-container,
-#urlbar-one-offs-container {
-  display: none !important;
-}
-
 #identity-box.chromeUI {
   display: none !important;
 }
@@ -18,14 +11,7 @@
   opacity: 0 !important;
 }
 
-#identity-box[pageproxystate="invalid"] #identity-icon,
-#urlbar-search-button,
-#urlbar .searchmode-switcher-icon {
-  display: none !important;
-}
-
-#urlbar-go-button,
-#urlbar .urlbar-go-button {
+#identity-box[pageproxystate="invalid"] #identity-icon {
   display: none !important;
 }
 
@@ -75,27 +61,6 @@
 #urlbar[open] > #urlbar-background {
   height: var(--urlbar-height) !important;
   background-clip: padding-box !important;
-}
-
-#star-button-box {
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
-#star-button-box #star-button {
-  opacity: 0 !important;
-}
-
-#vertical-tabs-container #tabbrowser-tabs,
-#vertical-tabs-container {
-  width: 100px !important;
-  min-width: 100px !important;
-  max-width: 100px !important;
-}
-
-#sidebar-box[sidebarcommand="viewTabsSidebar"] {
-  width: 100px !important;
-  min-width: 100px !important;
-  max-width: 100px !important;
 }
 
 #PersonalToolbar {
