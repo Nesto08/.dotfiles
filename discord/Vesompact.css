@@ -1,0 +1,100 @@
+/**
+ * @name Vesompact
+ * @author Destel
+ * @version 1.0.0
+ * @description A minimal and compact theme for Vesktop. Smaller server icons, cleaner folders, optimized spacing, and hidden scrollbars.
+ */
+
+:root {
+  --vvc2-scale: .82;
+  --vvc2-guild-gap: 4px;
+  --vvc2-channel-row: 28px;
+  --vvc2-message-font: 15px;
+}
+
+nav[aria-label="Servers sidebar"] [class*="stack"][aria-label="Servers"] > [class*="listItem"],
+nav[aria-label="Servers sidebar"] [class*="stack"][aria-label="Servers"] > [class*="folderGroup"] {
+  zoom: var(--vvc2-scale) !important;
+  flex-shrink: 0 !important;
+  align-self: center !important;
+}
+
+nav[aria-label="Servers sidebar"] [class*="tutorialContainer"] {
+  zoom: var(--vvc2-scale) !important;
+  flex-shrink: 0 !important;
+  align-self: center !important;
+}
+
+nav[aria-label="Servers sidebar"] [class*="stack"]:not([aria-label="Servers"]):not([class*="folderGuildsList"]) > [class*="listItem"]:not([class*="tutorialContainer"] [class*="listItem"]) {
+  zoom: var(--vvc2-scale) !important;
+  flex-shrink: 0 !important;
+  align-self: center !important;
+}
+
+nav[aria-label="Servers sidebar"] [class*="stack"][aria-label="Servers"] {
+  gap: var(--vvc2-guild-gap) !important;
+  align-items: center !important;
+}
+nav[aria-label="Servers sidebar"] [class*="folderGuildsList"] {
+  gap: var(--vvc2-guild-gap) !important;
+}
+
+.visual-refresh [class*="sidebarList"] [class*="containerDefault"] {
+  padding-block: 0 !important;
+}
+.visual-refresh [class*="sidebarList"] [class*="link"]:has([class*="name"]) {
+  min-height: var(--vvc2-channel-row) !important;
+}
+.visual-refresh [class*="messageListItem"] [class*="markup"] {
+  font-size: var(--vvc2-message-font) !important;
+  line-height: 1.4 !important;
+}
+
+nav[aria-label="Servers sidebar"]
+[class*="folderGroup"][class*="isExpanded"]
+ul[class*="folderGuildsList"] {
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+nav[aria-label="Servers sidebar"]
+[class*="folderGroup"][class*="isExpanded"]
+> span[class*="folderGroupBackground"] {
+    height: 105% !important;
+    max-height: 100.5% !important;
+    clip-path: none !important;
+}
+
+nav[aria-label="Servers sidebar"]
+ul[class*="folderGuildsList"] {
+    gap: 4px !important;
+    padding-block: 0 !important;
+}
+
+* {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+}
+
+*::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+*::-webkit-scrollbar-thumb,
+*::-webkit-scrollbar-track,
+*::-webkit-scrollbar-corner {
+    display: none !important;
+}
+
+nav[class*="guilds"] [class*="listItem"] 
+span[class*="item_"][class*="visible_"] {
+    display: none !important;
+}
+
+nav[class*="guilds"] [class*="listItem"] 
+span[class*="item_"] {
+    opacity: 0 !important;
+    visibility: hidden !important;
+}
