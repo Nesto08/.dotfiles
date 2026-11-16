@@ -1,14 +1,12 @@
 /**
  * @name Vesompact
  * @author Destel
- * @version 1.0.0
+ * @version 1.0.1
  * @description A minimal and compact theme for Vesktop. Smaller server icons, cleaner folders, optimized spacing, and hidden scrollbars.
  */
-
 :root {
   --vvc2-scale: .82;
   --vvc2-guild-gap: 4px;
-  --vvc2-channel-row: 28px;
   --vvc2-message-font: 15px;
 }
 
@@ -39,12 +37,6 @@ nav[aria-label="Servers sidebar"] [class*="folderGuildsList"] {
   gap: var(--vvc2-guild-gap) !important;
 }
 
-.visual-refresh [class*="sidebarList"] [class*="containerDefault"] {
-  padding-block: 0 !important;
-}
-.visual-refresh [class*="sidebarList"] [class*="link"]:has([class*="name"]) {
-  min-height: var(--vvc2-channel-row) !important;
-}
 .visual-refresh [class*="messageListItem"] [class*="markup"] {
   font-size: var(--vvc2-message-font) !important;
   line-height: 1.4 !important;
