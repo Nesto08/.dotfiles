@@ -104,3 +104,23 @@
   justify-content: center !important;
   flex-wrap: wrap !important;
 }
+
+#urlbar-go-button,
+.urlbar-go-button,
+#urlbar .urlbar-go-button,
+#urlbar-input-container .urlbar-go-button,
+#urlbar-go-button-container,
+#urlbar-go-button-container * {
+  display: none !important;
+  visibility: collapse !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#urlbar-searchmode-switcher,
+.searchmode-switcher,
+#searchmode-switcher-popup {
+  display: none !important;
+}
